@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T21:48:58.660247+00:00",
+  "last_updated": "2026-12-03T02:54:59.549129+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -4622,6 +4622,12 @@
     {
       "symbol": "FOCUS",
       "name": "Focus Lighting and Fixtures Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
       "isin": "",
       "exchange": "NSE"
     },
