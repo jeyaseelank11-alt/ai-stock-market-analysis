@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T14:46:51.340471+00:00",
+  "last_updated": "2026-12-09T17:11:32.699132+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -9138,6 +9138,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "MONOMARK",
+      "name": "Monomark Engineering (India) Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "MONTECARLO",
       "name": "Monte Carlo Fashions Limited",
       "isin": "",
@@ -13760,6 +13766,12 @@
     {
       "symbol": "SWANDEF",
       "name": "Swan Defence and Heavy Industries Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "SWARA",
+      "name": "Swara Baby Products Limited",
       "isin": "",
       "exchange": "NSE"
     },
