@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T17:11:32.699132+00:00",
+  "last_updated": "2026-12-10T18:44:28.947998+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -4214,6 +4214,12 @@
     {
       "symbol": "EMUDHRA",
       "name": "eMudhra Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "ENCUBE",
+      "name": "Encube Ethicals Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -12956,6 +12962,12 @@
     {
       "symbol": "SJVN",
       "name": "SJVN Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "SKCIL",
+      "name": "Shri Keshav Cements and Infra Limited",
       "isin": "",
       "exchange": "NSE"
     },
