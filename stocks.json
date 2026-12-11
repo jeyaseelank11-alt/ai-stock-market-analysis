@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T18:44:28.947998+00:00",
+  "last_updated": "2026-12-11T19:58:12.846639+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -2402,12 +2402,6 @@
     {
       "symbol": "BONLON",
       "name": "Bonlon Industries Limited",
-      "isin": "",
-      "exchange": "NSE"
-    },
-    {
-      "symbol": "BONLON-RE",
-      "name": "Bonlon Industries Limited-RE",
       "isin": "",
       "exchange": "NSE"
     },
@@ -5916,12 +5910,6 @@
       "exchange": "NSE"
     },
     {
-      "symbol": "HINDWAREAP",
-      "name": "Hindware Home Innovation Limited",
-      "isin": "",
-      "exchange": "NSE"
-    },
-    {
       "symbol": "HINDZINC",
       "name": "Hindustan Zinc Limited",
       "isin": "",
@@ -6596,6 +6584,12 @@
     {
       "symbol": "INSPIRISYS",
       "name": "Inspirisys Solutions Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "INTEGRIS",
+      "name": "Integris Medtech Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -14280,6 +14274,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "TIERAMET",
+      "name": "Tieramet Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "TIGERLOGS",
       "name": "Tiger Logistics (India) Limited",
       "isin": "",
@@ -14378,6 +14378,12 @@
     {
       "symbol": "TMB",
       "name": "Tamilnad Mercantile Bank Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "TMCINDIA",
+      "name": "TMC Transformers (India) Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -14504,6 +14510,12 @@
     {
       "symbol": "TRAVELFOOD",
       "name": "Travel Food Services Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "TRAVELPLUS",
+      "name": "Travelstack Tech Limited",
       "isin": "",
       "exchange": "NSE"
     },
