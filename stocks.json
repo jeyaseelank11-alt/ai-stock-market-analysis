@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T19:58:12.846639+00:00",
+  "last_updated": "2026-12-14T19:52:48.747519+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -2076,6 +2076,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "BGLOBAL",
+      "name": "Bharatiya Global Infomedia Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "BGRENERGY",
       "name": "BGR Energy Systems Limited",
       "isin": "",
@@ -2802,6 +2808,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "CEREBRAINT",
+      "name": "Cerebra Integrated Technologies Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "CESC",
       "name": "CESC Limited",
       "isin": "",
@@ -2972,6 +2984,12 @@
     {
       "symbol": "CLSEL",
       "name": "Chaman Lal Setia Exports Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "CMICABLES",
+      "name": "CMI Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -3998,6 +4016,12 @@
     {
       "symbol": "EDELWEISS",
       "name": "Edelweiss Financial Services Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "EDUCOMP",
+      "name": "Educomp Solutions Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -5480,6 +5504,12 @@
     {
       "symbol": "GUJTHEM",
       "name": "Gujarat Themis Biosyn Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "GUJVICTORY",
+      "name": "Gujarat Victory Forgings Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -7980,6 +8010,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "LASA",
+      "name": "Lasa Supergenerics Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "LASERPOWER",
       "name": "Laser Power & Infra Limited",
       "isin": "",
@@ -9380,6 +9416,12 @@
     {
       "symbol": "NACLIND",
       "name": "NACL Industries Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "NAGAFERT",
+      "name": "Nagarjuna Fertilizers and Chemicals Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -11280,6 +11322,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "RAJVIR",
+      "name": "Rajvir Industries Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "RALLIS",
       "name": "Rallis India Limited",
       "isin": "",
@@ -12354,6 +12402,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "SELMC",
+      "name": "SEL Manufacturing Company Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "SEMAC",
       "name": "Semac Construction Limited",
       "isin": "",
@@ -12974,6 +13028,12 @@
     {
       "symbol": "SKFINDUS",
       "name": "SKF India (Industrial) Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "SKIL",
+      "name": "SKIL Infrastructure Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -13904,6 +13964,12 @@
     {
       "symbol": "TANAA",
       "name": "Taneja Aerospace & Aviation Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "TANFACIND",
+      "name": "Tanfac Industries Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -14850,6 +14916,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "UNIVAFOODS",
+      "name": "Univa Foods Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "UNIVASTU",
       "name": "Univastu India Limited",
       "isin": "",
@@ -15530,6 +15602,12 @@
     {
       "symbol": "WANBURY",
       "name": "Wanbury Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "WARDINMOBI",
+      "name": "Wardwizard Innovations & Mobility Limited",
       "isin": "",
       "exchange": "NSE"
     },
