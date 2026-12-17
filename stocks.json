@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T14:43:59.381553+00:00",
+  "last_updated": "2026-12-17T10:18:54.302319+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -4530,6 +4530,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "FIBE",
+      "name": "Social Worth Technologies Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "FIBERWEB",
       "name": "Fiberweb (India) Limited",
       "isin": "",
@@ -7800,6 +7806,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "KRISHNAGVK",
+      "name": "KRISHNA GVK LUXURY HOTELS LIMITED",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "KRITI",
       "name": "Kriti Industries (India) Limited",
       "isin": "",
@@ -7946,6 +7958,12 @@
     {
       "symbol": "LAKSHMIMIL",
       "name": "Lakshmi Mills Company Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "LALBABA",
+      "name": "Lalbaba Engineering Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -13898,12 +13916,6 @@
     {
       "symbol": "TAINWALCHM",
       "name": "Tainwala Chemical and Plastic (I) Limited",
-      "isin": "",
-      "exchange": "NSE"
-    },
-    {
-      "symbol": "TAJGVK",
-      "name": "Taj GVK Hotels & Resorts Limited",
       "isin": "",
       "exchange": "NSE"
     },
