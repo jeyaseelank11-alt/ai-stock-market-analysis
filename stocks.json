@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T10:18:54.302319+00:00",
+  "last_updated": "2026-12-18T09:56:49.105225+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -1466,6 +1466,12 @@
     {
       "symbol": "ATLASCYCLE",
       "name": "Atlas Cycles (Haryana) Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "ATOMBERG",
+      "name": "Atomberg Technologies Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -11030,6 +11036,12 @@
     {
       "symbol": "PRIORITY",
       "name": "Priority Jewels Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "PRISMOYO",
+      "name": "Oravel Stays Limited",
       "isin": "",
       "exchange": "NSE"
     },
