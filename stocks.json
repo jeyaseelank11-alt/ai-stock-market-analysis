@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T10:38:38.182664+00:00",
+  "last_updated": "2026-12-23T10:40:25.255445+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -12924,6 +12924,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "SILLVERTON",
+      "name": "Sillverton Industries Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "SILVERTUC",
       "name": "Silver Touch Technologies Limited",
       "isin": "",
@@ -13790,6 +13796,12 @@
     {
       "symbol": "SUZLON",
       "name": "Suzlon Energy Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "SVATANTRA",
+      "name": "Svatantra Microfin Limited",
       "isin": "",
       "exchange": "NSE"
     },
