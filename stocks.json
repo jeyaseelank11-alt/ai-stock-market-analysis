@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T10:40:25.255445+00:00",
+  "last_updated": "2026-12-24T10:48:48.307783+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -1064,6 +1064,12 @@
     {
       "symbol": "APOORVA",
       "name": "Apoorva Leasing Finance and Investment Company Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "APPLCONTNR",
+      "name": "APPL Containers Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -2678,6 +2684,12 @@
     {
       "symbol": "CARERATING",
       "name": "CARE Ratings Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "CARLINDIA",
+      "name": "Carlsberg India Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -6026,6 +6038,12 @@
     {
       "symbol": "HORIZONIND",
       "name": "Horizon Industrial Parks Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "name": "Hotel Polo Towers Limited",
       "isin": "",
       "exchange": "NSE"
     },
@@ -14804,6 +14822,12 @@
     {
       "symbol": "UGROCAP",
       "name": "Ugro Capital Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "UJINPHARMA",
+      "name": "Ujin Pharma Limited",
       "isin": "",
       "exchange": "NSE"
     },
