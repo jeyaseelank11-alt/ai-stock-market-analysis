@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T11:28:47.689804+00:00",
+  "last_updated": "2026-12-30T11:05:29.809272+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -7446,6 +7446,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "KBUILD",
+      "name": "Krishna Buildspace Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "KCP",
       "name": "KCP Limited",
       "isin": "",
@@ -12396,6 +12402,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "SDE",
+      "name": "Sagar Defence Engineering Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "SEAMECLTD",
       "name": "Seamec Limited",
       "isin": "",
@@ -13716,6 +13728,12 @@
       "exchange": "NSE"
     },
     {
+      "symbol": "SUPREET",
+      "name": "Supreet Chemicals Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
       "symbol": "SUPREME",
       "name": "Supreme Holdings & Hospitality (India) Limited",
       "isin": "",
@@ -14136,7 +14154,7 @@
       "exchange": "NSE"
     },
     {
-      "symbol": "TCIEXP",
+      "symbol": "TCIEXG",
       "name": "TCI Express Limited",
       "isin": "",
       "exchange": "NSE"
