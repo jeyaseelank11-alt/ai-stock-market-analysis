@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T11:05:29.809272+00:00",
+  "last_updated": "2026-12-31T11:25:52.330632+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -14486,6 +14486,12 @@
     {
       "symbol": "TITAN",
       "name": "Titan Company Limited",
+      "isin": "",
+      "exchange": "NSE"
+    },
+    {
+      "symbol": "TITANSEC",
+      "name": "Titan Securities Limited",
       "isin": "",
       "exchange": "NSE"
     },
