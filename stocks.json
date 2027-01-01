@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T11:25:52.330632+00:00",
+  "last_updated": "2027-01-01T11:39:27.386181+00:00",
   "exchanges": [
     "NSE",
     "BSE"
@@ -2606,12 +2606,6 @@
     {
       "symbol": "CALSOFT",
       "name": "California Software Company Limited",
-      "isin": "",
-      "exchange": "NSE"
-    },
-    {
-      "symbol": "CAMLIN-RE1",
-      "name": "Camlin Fine Sciences Limited-RE",
       "isin": "",
       "exchange": "NSE"
     },
